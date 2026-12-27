@@ -1,0 +1,11 @@
+{
+  "name": "nick-toeic-900",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
+    "test": "node scripts/build.mjs && node scripts/test.mjs && node scripts/build-pages.mjs && node scripts/test-pages.mjs"
+  }
+}
